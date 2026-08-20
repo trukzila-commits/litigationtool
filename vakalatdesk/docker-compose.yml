@@ -1,0 +1,15 @@
+services:
+  vakalatdesk:
+    build: .
+    image: vakalatdesk-pro
+    container_name: vakalatdesk
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+    volumes:
+      - vakalatdesk-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  vakalatdesk-data:

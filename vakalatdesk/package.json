@@ -1,0 +1,22 @@
+{
+  "name": "vakalatdesk-pro",
+  "version": "1.0.0",
+  "description": "VakalatDesk Pro - GST & Income Tax Litigation Command Center for team work tracking, department visits, plans of action and gamified productivity.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build:css": "tailwindcss -i ./public/css/tailwind-input.css -o ./public/css/tailwind-built.css --minify"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
